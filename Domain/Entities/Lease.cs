@@ -7,7 +7,7 @@ using System.Text;
 
 namespace Domain.Entities
 {
-    public class Lease
+    public class Lease : BaseEntity
     {
         [Key]
         public Guid Id { get; set; }

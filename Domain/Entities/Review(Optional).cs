@@ -1,11 +1,12 @@
-﻿using System;
+﻿using Domain.Entities;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text;
 
 namespace Domin.Entities
 {
-    public class Review_Optional_
+    public class Review_Optional : BaseEntity
     {
         public class Review
         {

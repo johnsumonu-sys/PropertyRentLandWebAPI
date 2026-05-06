@@ -1,11 +1,12 @@
-﻿using Domin.Enums;
+﻿using Domain.Entities;
+using Domin.Enums;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
 namespace Domin.Entities
 {
-    public class Property
+    public class Property : BaseEntity
     {
     public Guid Id {get; set;}
     public string Title {get; set;} // "A Mini Flat at Ijaiye 

@@ -1,10 +1,11 @@
-﻿using System;
+﻿using Domain.Entities;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
 namespace Domin.Entities
 {
-    public class Document_Optional_
+    public class Document_Optional : BaseEntity
     {
         public Guid Id { get; set; } // Primary Key
 

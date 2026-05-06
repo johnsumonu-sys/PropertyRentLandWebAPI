@@ -1,11 +1,12 @@
-﻿using Domin.Enums;
+﻿using Domain.Entities;
+using Domin.Enums;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
 namespace Domin.Entities
 {
-    public class Rentschedule
+    public class Rentschedule : BaseEntity
     {
         // Primary Key
         public Guid Id { get; set; }

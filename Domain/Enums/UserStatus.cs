@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Domin.Enums
+namespace Domain.Enums
 {
     public enum UserStatus
     {

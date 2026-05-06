@@ -1,10 +1,11 @@
-﻿using System;
+﻿using Domain.Entities;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
 namespace Domin.Entities
 {
-    public class PropertyImage
+    public class PropertyImage : BaseEntity
     {
         public Guid Id { get; set; }
 

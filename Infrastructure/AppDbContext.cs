@@ -1,10 +1,9 @@
-﻿using Domin.Entities;
+﻿using Domain.Entities;
 using System;
 using System.Collections.Generic;
 using System.Reflection.Emit;
 using System.Reflection.Metadata;
 using System.Text;
-using static Domin.Entities.Review_Optional_;
 
 namespace Infrastructure
 {
